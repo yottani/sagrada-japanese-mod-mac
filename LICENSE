@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 Sagrada Japanese Localization Mod Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Disclaimer & Acknowledgments (免責事項・謝辞)
+-------------------------------------------------------------------------------
+This project is an unofficial fan-made localization mod for "Sagrada"
+(macOS Steam version) and is not affiliated with, endorsed by, or supported by:
+- Dire Wolf Digital (Digital version developer & publisher)
+- Floodgate Games, LLC (Original board game creator & copyright holder)
+- Valve Corporation / Steam (Distribution platform)
+
+All original game assets, trademarks, and copyrights belong to their respective
+owners. This repository does NOT contain or redistribute any copyrighted game
+files or proprietary assets; it only provides localization text and patching
+scripts for legally owned copies of the game.
+
+本プロジェクトは Steam 版『Sagrada』の非公式ファンメイド日本語化Modであり、
+デジタル版の開発・販売元である Dire Wolf Digital、原作ボードゲームの権利元で
+ある Floodgate Games, LLC、および配信プラットフォームである Steam（Valve
+Corporation）とは一切関係ありません。
+ゲーム本体のアセット・商標・著作権はすべて各権利者に帰属します。本リポジトリ
+には著作権で保護されたゲーム本体ファイルは一切含まれていません。

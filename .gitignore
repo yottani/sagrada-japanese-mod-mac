@@ -1,0 +1,7 @@
+.venv/
+backup/
+build/
+fonts/
+.DS_Store
+__pycache__/
+*.pyc
